@@ -3,7 +3,7 @@ import hmac
 import time
 from urllib.parse import urlsplit
 
-import httpx
+import httpx2 as httpx
 import jwt
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.datastructures import Headers
